@@ -1,5 +1,21 @@
-此项目为戴尔灵越 7580 黑苹果 EFI 项目
-此項目為戴爾靈越 7580 黑蘋果 EFI 項目
-This project is a Hackintosh EFI patch project for the Dell Inspiron 7580.
-Ce projet est un projet de correctif EFI Hackintosh pour le Dell Inspiron 7580.
-Этот проект — проект патча EFI Hackintosh для Dell Inspiron 7580.
+# Dell-Inspiron-15-7580-Hackintosh
+OpenCore 1.0.6 EFI for Dell Inspiron 15 7580 (Whiskey Lake i7-8565U)
+
+本项目旨在为戴尔灵越 7580 提供高版本 macOS 引导方案。
+- Sonoma 版本稳定可用
+- macOS 15 Sequoia 为实验性支持
+- 无线采用 HeliPort 方案管理
+
+独显 MX150 在 macOS 下无法驱动，默认屏蔽。
+
+## 📦 获取 EFI
+前往 [Releases](https://github.com/AppleMac13/Dell-Inspiron-15-7580-Hackintosh/releases) 下载。
+
+## ⚙️ BIOS 基础要求
+1. 关闭 Secure Boot
+2. DVMT 设置为 64M
+3. 关闭 CFG Lock（或使用补丁绕过）
+4. SATA 模式设置为 AHCI
+
+## ❗ 免责声明
+项目仅用于技术学习与研究，黑苹果存在兼容性限制，使用风险自负。
