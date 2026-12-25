@@ -1,5 +1,5 @@
 # Dell-Inspiron-15-7580-Hackintosh
-OpenCore 1.0.6 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
+OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 
 本项目旨在为戴尔灵越 7580 提供高版本 macOS 引导方案(向下兼容到macOS BigSur，自行添加相应无线驱动)。
 - Sonoma 版本稳定可用
