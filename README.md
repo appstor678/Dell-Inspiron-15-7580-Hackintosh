@@ -2,8 +2,8 @@
 OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 
 本项目旨在为戴尔灵越 7580 提供高版本 macOS 引导方案(向下兼容到macOS BigSur，自行添加相应无线驱动)。
-- Sequia 版本稳定可用
-- macOS 26 Tahoe 为实验性支持
+- Sonoma、Sequia、Tahoe 全部版本稳定可用
+- 实验性支持：无
 - 无线采用 AirPortitlwm 方案管理
 
 独显 MX150 在 macOS 下无法驱动，默认屏蔽。
