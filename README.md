@@ -5,6 +5,7 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - Sonoma、Sequia、Tahoe 全部版本稳定可用
 - 实验性支持：无
 - 无线采用 AirPortitlwm 方案管理
+- 我在2026.12.28尝试修复HDMI输出时失败了😔
 
 独显 MX150 在 macOS 下无法驱动，默认屏蔽。
 
