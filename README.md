@@ -2,6 +2,9 @@
 OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 
 本项目旨在为戴尔灵越 7580 提供高版本 macOS 引导方案并向下兼容到macOS BigSur，需自行添加相应无线驱动（其实起初这个项目只是为13及以上且使用MacBook SMBIOS时的黑屏问题提供了显示补丁）
+
+事先声明：我不会放弃对老系统的EFI更新，如果新EFI有对于遗留问题的修复也会同步发布针对老版本macOS的EFI包(所以以后一个Release可能会包含多个macOS的EFI)
+
 - Sonoma、Sequia、Tahoe 全部版本稳定可用
 - 实验性支持：无
 - 无线采用 AirPortitlwm 方案管理
@@ -10,6 +13,8 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - 1026.12.29尝试修复DP视频输出失败了
 - 本项目为独立项目，与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均使用现有工具生成
 - DarkyHArry我要单独说一嘴：他的是印度版的，与亚洲、美洲、欧盟版本的全部不通用，对于我们没有任何实际作用，就算有印度版机器的他的包也基本无法使用，纯亮机包，键盘都没驱动，感兴趣的[自己看吧](https://github.com/DarkyHArry/Hackintosh-Dell-7580)
+
+- 修复进展：
 - 正在尝试修复 OpenIntelWireless 遗留的睡眠唤醒重载网卡失败的问题，现在已经补齐唤醒重载网卡逻辑，可以搜索到网络但是无法连接
 - HeliPort版本也有这个问题，这是我之前没注意到的
 
