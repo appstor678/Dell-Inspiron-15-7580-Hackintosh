@@ -10,6 +10,7 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - 1026.12.29尝试修复DP视频输出失败了
 - 本项目为独立项目，与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均使用现有工具生成
 - DarkyHArry我要单独说一嘴：他的是印度版的，与亚洲、美洲、欧盟版本的全部不通用，对于我们没有任何实际作用，就算有印度版机器的他的包也基本无法使用，纯亮机包，键盘都没驱动，感兴趣的[自己看吧](https://github.com/DarkyHArry/Hackintosh-Dell-7580)
+- 正在尝试修复 OpenIntelWireless 遗留的睡眠唤醒重载网卡失败的问题
 
 - 不予修复：
 HDMI视频输出：
