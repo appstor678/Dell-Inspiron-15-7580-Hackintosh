@@ -7,8 +7,10 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - 无线采用 AirPortitlwm 方案管理
 - 我在2026.12.28尝试修复HDMI输出时失败了😔
 - 1026.12.29尝试修复DP视频输出失败了
+- 本项目为独立项目，与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均使用现有工具生成
+- DarkyHArry我要单独说一嘴：他的是印度版的，与亚洲、美洲、欧盟版本的全部不通用，对于我们没有任何实际作用，就算有印度版机器的他的包也基本无法使用，纯亮机包，键盘都没驱动，感兴趣的[自己看吧](https://github.com/DarkyHArry/Hackintosh-Dell-7580)
 
--不予修复：
+- 不予修复：
 HDMI视频输出：
 由于HDMI物理直通MX150独立显卡，物理上就无法接收UHD620的视频信号，但由于MX150无法驱动所以连带HDMI也无法使用
 
@@ -18,7 +20,7 @@ USB-C DP可以接收UHD620的视频信号，但是与macOSeDP输出冲突，DP�
 独显 MX150 在 macOS 下无法驱动，默认屏蔽(要是有哪些不信邪的犟种不信邪也可以关闭ACPI的dGPU.aml，可能会黑屏或者Kernel panic，别怪我没提醒你)
 
 ## 获取 EFI
-前往 [Releases](https://github.com/appstor678/Dell-Inspiron-15-7580-Hackintosh/releases) 下载。
+前往 [Releases](https://github.com/appstor678/Dell-Inspiron-15-7580-Hackintosh/releases) 下载(主要是方便记更新日志)。
 
 ## BIOS 基础要求
 1. 关闭 Secure Boot
