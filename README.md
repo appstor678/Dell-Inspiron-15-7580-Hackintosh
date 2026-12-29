@@ -13,7 +13,8 @@ HDMI视频输出：
 由于HDMI物理直通MX150独立显卡，物理上就无法接收UHD620的视频信号，但由于MX150无法驱动所以连带HDMI也无法使用
 
 DP视频输出：
-USB-C DP可以接收UHD620的视频信号，但是与macOSeDP输出冲突，DP在CON1端口，macOS的eDP默认端口就在CON1，eDP在CON0，SSDT-Display.aml的作用是把CON1端口映射到CON0来点亮eDP，CON0在Apple原生驱动里才是DP(新款MacBook有HDMI，但是单独走原生雷雳TP口)但CON0在macOS是DP，由于WEG限制只能单次映射，CON1映射到CON0点亮eDP后不能再把CON0映射回CON1
+USB-C DP可以接收UHD620的视频信号，但是与macOSeDP输出冲突，DP在CON1端口，macOS的eDP默认端口就在CON1，eDP在CON0，SSDT-Display.aml的作用是把CON1端口映射到CON0来点亮eDP，CON0在Apple原生驱动里才是DP(新款MacBook有HDMI，但是单独走原生雷雳TP口)但CON0在macOS是DP，由于WEG限制只能单次映射，CON1映射到CON0点亮eDP后不能再把CON0映射回CON1。然后OCBoot和老吴黑苹果工作室的EFI能点亮DP是因为他们两个就没做任何映射，DP输出的视频信号原本是给eDP的，所以他们的eDP都是黑的，详见[v1.4 Release]
+(https://github.com/appstor678/Dell-Inspiron-15-7580-Hackintosh/releases/tag/v1.4/)
 
 独显 MX150 在 macOS 下无法驱动，默认屏蔽(要是有哪些不信邪的犟种不信邪也可以关闭ACPI的dGPU.aml，可能会黑屏或者Kernel panic，别怪我没提醒你)
 
