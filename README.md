@@ -5,6 +5,7 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - Sonoma、Sequia、Tahoe 全部版本稳定可用
 - 实验性支持：无
 - 无线采用 AirPortitlwm 方案管理
+- 三码自己记得刷，我这个是占位的(空的应该也能开机吧)
 - 我在2026.12.28尝试修复HDMI输出时失败了😔
 - 1026.12.29尝试修复DP视频输出失败了
 - 本项目为独立项目，与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均使用现有工具生成
