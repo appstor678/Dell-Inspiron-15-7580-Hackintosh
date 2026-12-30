@@ -10,6 +10,8 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - 无线采用 AirPortitlwm 方案管理
 - 三码自己记得刷，我这个是占位的(空的应该也能开机吧)
 
+预计在2027-1.10（UTC+8）之前发布v1.7并添加AWDL支持（不保证）
+
 **修复进展：**
 - 正在尝试修复 OpenIntelWireless 遗留的睡眠唤醒重载网卡失败的问题，现在已经补齐唤醒重载网卡逻辑，可以搜索到网络但是无法连接(失败)
 - HeliPort版本也有这个问题，这是我之前没注意到的
