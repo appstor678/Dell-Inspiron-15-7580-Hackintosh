@@ -10,17 +10,18 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - 无线采用 AirPortitlwm 方案管理
 - 三码自己记得刷，我这个是占位的(空的应该也能开机吧)
 
-预计在2027-1.10（UTC+8）之前发布v1.7并添加AWDL支持（不保证）
-
-**修复进展：**
+## 修复进展：
 - 正在尝试修复 OpenIntelWireless 遗留的睡眠唤醒重载网卡失败的问题，现在已经补齐唤醒重载网卡逻辑，可以搜索到网络但是无法连接(失败)
 - HeliPort版本也有这个问题，这是我之前没注意到的
 
-**修复历史：**
+## 修复历史：
 - 我在2026.12.28尝试修复HDMI输出时失败了😔
 - 2026.12.29 (UTC+8 10:23AM～13:37PM)尝试修复DP视频输出失败了
 - 2026.12.29 (UTC+8 13:48PM～20:51PM)尝试修复睡眠唤醒掉网卡失败了，这玩意他妈是英特尔的固件有问题，我也无能为力啊！
-- 本项目为独立项目，与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均(SSDT-Display.aml除外)使用现有工具生成
+- 2026.12.31（UTC+8 18:53PM）为macOS26添加了AWDL支持（26.7至26.7.5之间，老系统的AWDL后续将会陆续添加）
+
+## 本项目为独立项目
+与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均(SSDT-Display.aml除外)使用现有工具生成
 - DarkyHArry我要单独说一嘴：他的是印度版的，与亚洲、美洲、欧盟版本的全部不通用，对于我们没有任何实际作用，就算有印度版机器的他的包也基本无法使用，纯亮机包，键盘都没驱动，感兴趣的[自己看吧](https://github.com/DarkyHArry/Hackintosh-Dell-7580)
 
 ## 不予修复：
@@ -39,7 +40,7 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
  DP是因为他们两个就没做任何映射，DP输出的视频信号原本是
  给eDP的，所以他们的eDP都是黑的，详见[v1.4 Release](https://github.com/appstor678/Dell-Inspiron-15-7580-Hackintosh/releases/tag/v1.4/)
 
-**英特尔网卡睡眠唤醒后失联：**
+ **英特尔网卡睡眠唤醒后失联：**
 英特尔固件返回的硬件描述服为“0-FFFFFFFF”，macOS判定为无效设备，所以拒绝kext向网卡握手的请求
 
 ## 关于独显
