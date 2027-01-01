@@ -18,7 +18,7 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 - 我在2026.12.28尝试修复HDMI输出时失败了😔
 - 2026.12.29 (UTC+8 10:23AM～13:37PM)尝试修复DP视频输出失败了
 - 2026.12.29 (UTC+8 13:48PM～20:51PM)尝试修复睡眠唤醒掉网卡失败了，这玩意他妈是英特尔的固件有问题，我也无能为力啊！
-- 2026.12.31（UTC+8 18:53PM）为macOS26添加了AWDL支持（26.7至26.7.5之间，老系统的AWDL后续将会陆续添加）
+- 2027.1.1（UTC+8 18:10PM）为macOS15添加了AWDL支持（AWDL仅支持15.0至15.7与26.7至26.7.5之间）
 
 ## 本项目为独立项目
 与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均(SSDT-Display.aml除外)使用现有工具生成
