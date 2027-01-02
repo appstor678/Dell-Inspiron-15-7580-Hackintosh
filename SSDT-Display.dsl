@@ -1,8 +1,8 @@
 DefinitionBlock ("", "SSDT", 2, "ACDT", "Display", 0x00000000)
 {
-    External (_SB_.PCI0.IGPU, DeviceObj)
+    External (_SB_.PCI0.GFX0, DeviceObj)
 
-    Scope (_SB.PCI0.IGPU)
+    Scope (_SB.PCI0.GFX0)
     {
         If (_OSI ("Darwin"))
         {
