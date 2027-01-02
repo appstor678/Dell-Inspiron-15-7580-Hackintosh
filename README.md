@@ -1,7 +1,7 @@
 # Dell-Inspiron-15-7580-Hackintosh
 OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 
-本项目旨在为戴尔灵越 7580 提供高版本 macOS 引导方案并向下兼容到macOS BigSur，需自行添加相应无线驱动（其实起初这个项目只是为13及以上且使用MacBook SMBIOS时的黑屏问题提供了显示补丁）
+本项目旨在为戴尔灵越 7580 提供高版本 macOS 引导方案并向下兼容到macOS Catalina，需自行添加相应无线驱动（其实起初这个项目只是为13及以上且使用MacBook SMBIOS时的黑屏问题提供了显示补丁）
 
 事先声明：我不会放弃对老系统的EFI更新，如果新EFI有对于遗留问题的修复也会同步发布针对老版本macOS的EFI包(所以以后一个Release可能会包含多个macOS的EFI)
 
@@ -12,13 +12,15 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
 
 ## 修复进展：
 - 正在尝试修复 OpenIntelWireless 遗留的睡眠唤醒重载网卡失败的问题，现在已经补齐唤醒重载网卡逻辑，可以搜索到网络但是无法连接(失败)
+- 
 - HeliPort版本也有这个问题，这是我之前没注意到的
 
 ## 修复历史：
 - 2026.12.28 (UTC+8 9:23AM～14:44PM)尝试修复HDMI输出时失败了😔
 - 2026.12.29 (UTC+8 10:23AM～13:37PM)尝试修复DP视频输出失败了
-- 2026.12.29 (UTC+8 13:48PM～20:51PM)尝试修复睡眠唤醒掉网卡失败了，这玩意他妈是英特尔的固件有问题，我也无能为力啊！(详情见不予修复段落)
-- 2027.1.1（UTC+8 18:10PM）为macOS15添加了AWDL支持（AWDL仅支持15.7.3至15.8.x与26.7至26.7.5之间，macOS14的AWDL不支持 intelAC9560NGW，只支持AX210和AX200，macOS13及以下不支持AWDL，）
+- 2026.12.29 (UTC+8 13:48PM～20:51PM)尝试修复睡眠唤醒掉网卡失败了，这玩意他妈是英特尔的固件有问题，我也无能为力啊！(我的判断有误，返回的确实是0xFFFFFFFF，不过这是由 Dortania 官方提供的名为GPRW引起的，它将网卡定义为仅可从 S0 唤醒，实际上macOS用的是 S1 睡眠补丁会认为不满足条件拒绝初始化网卡，已修正，实测原先掉卡的10.15改完GPRW已经不掉卡了，正在逐个测试高版本)
+- 2027.1.1（UTC+8 14:32PM～18:10PM）为macOS15添加了AWDL支持（AWDL仅支持15.7.3至15.8.x与26.7至26.7.5之间，macOS14的AWDL不支持 intelAC9560NGW，只支持AX210和AX200，macOS13及以下不支持AWDL，）
+- 2027.1.2（UTC+8 0:11AM～10:23AM）尝试再次修复睡眠唤醒掉网卡（部分成功）
 
 ## 本项目为独立项目
 与ppjjhh、queensferryme、老吴黑苹果工作室、OCBoot无任何关联，所有的SSDT补丁均(SSDT-Display.aml除外)使用现有工具生成
@@ -39,9 +41,6 @@ OpenCore 1.0.8 EFI for Dell Inspiron 15 7580 (Whiskey Lake i5-8265U)
  CON0映射回CON1。然后OCBoot和老吴黑苹果工作室的EFI能点亮
  DP是因为他们两个就没做任何映射，DP输出的视频信号原本是
  给eDP的，所以他们的eDP都是黑的，详见[v1.4 Release](https://github.com/appstor678/Dell-Inspiron-15-7580-Hackintosh/releases/tag/v1.4/)
-
- **英特尔网卡睡眠唤醒后失联：**
-英特尔固件返回的硬件描述服为“0-FFFFFFFF”，macOS判定为无效设备，所以拒绝kext向网卡握手的请求
 
 ## 关于独显
 独显 MX150 在 macOS 下无法驱动，默认屏蔽(要是有哪些不信邪的犟种不信邪也可以关闭ACPI的dGPU.aml，可能会黑屏或者Kernel panic，别怪我没提醒你)
